@@ -1,0 +1,23 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+model Summary {
+  id            String   @id @default(auto()) @map("_id") @db.ObjectId
+  originalText  String   // Original text or file content
+  fileName      String?  // Original file name if uploaded
+  summaryResult String   // Generated summary
+  lengthType    String   // short, medium, long
+  wordCount     Int      // Word count of original text
+  summaryWordCount Int   // Word count of summary
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
