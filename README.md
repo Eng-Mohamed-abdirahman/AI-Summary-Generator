@@ -60,8 +60,7 @@ HUGGINGFACE_API_KEY=your_huggingface_api_key_here
 
 # MongoDB Connection String
 # For local MongoDB: mongodb://localhost:27017/ai-summary-generator
-# For MongoDB Atlas: mongodb+srv://username:password@cluster.mongodb.net/ai-summary-generator
-DATABASE_URL="mongodb+srv://username:password@cluster.mongodb.net/ai-summary-generator?retryWrites=true&w=majority"
+DATABASE_URL="your_mongodb_connection_string_here"
 ```
 
 ### Step 4: Generate Prisma Client and Push Schema
